@@ -1,7 +1,7 @@
 {
- "ok": true,
+ "ok": false,
  "updated": "2026-12-02T08:15:00+01:00",
- "checked": "2026-12-02T07:26:29.518055+00:00",
+ "checked": "2026-12-02T07:31:35.457860+00:00",
  "stations": [
   {
    "id": "TOS02004365",
@@ -24,5 +24,6 @@
    "raw": "TOS02004365 | Serchio | Vecchiano (GPRS) | PI | S3 | 9.00 | 7.50 | 1.55 ↓ | -0.04 | -0.08 | -0.08 | 02/12 08.15"
   }
  ],
- "missing": []
+ "missing": [],
+ "error": "sito non raggiungibile"
 }
