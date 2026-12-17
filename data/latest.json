@@ -1,14 +1,14 @@
 {
  "ok": true,
- "updated": "2026-12-17T12:15:00+01:00",
- "checked": "2026-12-17T11:21:11.606510+00:00",
+ "updated": "2026-12-17T12:20:00+01:00",
+ "checked": "2026-12-17T11:26:17.807004+00:00",
  "stations": [
   {
    "id": "TOS02004365",
    "name": "Vecchiano",
    "level": 1.33,
    "delta": 0.0,
-   "trend": "rising",
+   "trend": "steady",
    "flow": null,
    "soglie": [
     7.5,
@@ -20,8 +20,8 @@
     "1h": 0.14
    },
    "notifica_da": 7.0,
-   "stamp": "2026-12-17T12:15:00+01:00",
-   "raw": "TOS02004365 | Serchio | Vecchiano (GPRS) | PI | S3 | 9.00 | 7.50 | 1.33 ↑ | 0.09 | 0.14 | 0.14 | 17/12 12.15"
+   "stamp": "2026-12-17T12:20:00+01:00",
+   "raw": "TOS02004365 | Serchio | Vecchiano (GPRS) | PI | S3 | 9.00 | 7.50 | 1.33 ↑ | 0.09 | 0.14 | 0.14 | 17/12 12.20"
   }
  ],
  "missing": []
